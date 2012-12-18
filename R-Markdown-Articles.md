@@ -1,1 +1,1 @@
-R Markdown Articles
+R Markdown articles can include a mixture of C++ and R code as well as textual content formatted using Markdown. 
