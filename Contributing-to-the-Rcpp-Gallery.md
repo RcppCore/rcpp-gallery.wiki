@@ -9,3 +9,5 @@ In either case, you can choose one of two formats for your article:
 1. **Doxygen** &mdash; A C++ source file annotated with [Doxygen](http://www.stack.nl/~dimitri/doxygen/) comments that are converted into freestanding text when published to the web (for more details see [[Doxygen-Articles]]).
 
 2. **R Markdown** &mdash; A source file that intermixes C++ and R code with markdown formatted text (for more details see [[R-Markdown-Articles]]).
+
+If you are submitting a pull request or want to preview what your article will look like once it's published, you'll likely want to clone the Rcpp Gallery repository and setup a local development configuration. Details on doing this are covered in the [[Development]] article.
