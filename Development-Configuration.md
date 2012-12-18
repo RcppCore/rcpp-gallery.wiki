@@ -32,6 +32,11 @@ This will run a local web server at [http://localhost:4000](http://localhost:400
 
 ## Building and Testing
 
+To build and test articles you simple save appropriately formatted files into the `src` directory and then run `make`. Rcpp Gallery articles are created using one of two formats:
+
+1. **Doxygen** &mdash; A C++ source file annotated with [Doxygen](http://www.stack.nl/~dimitri/doxygen/) comments that are converted into freestanding text when published to the web. For more details on using Doxygen see [[Doxgen-Articles]].
+
+2. **R Markdown** &mdash; A source file that intermixes C++ and R code with markdown formatted text. For more details on using R Markdown see [[R-Markdown-Articles]].
 
 
 
