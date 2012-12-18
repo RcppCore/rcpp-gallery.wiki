@@ -35,7 +35,9 @@ DataFrame modifyDataFrame(DataFrame df) {
   // return a new data frame
   return DataFrame::create(_["a"]= a, _["b"]= b);
 }
-`` ` ``
+<code>
+&#96;&#96;&#96;
+</code>
 
 Note the use of the `_["a"]` syntax to create named arguments to the 
 `DataFrame::create` function.
