@@ -27,8 +27,7 @@ After you've cloned a copy of the Rcpp Gallery repository onto your local system
 make preview
 ```
 
-This will run a local web server at [http://localhost:4000](http://localhost:4000) that will serve a local preview of the website.
-
+This will run a local web server at [http://localhost:4000](http://localhost:4000) that will serve a local preview of the website. One important note about site preview: the global article search on the home page searches the Rcpp Gallery on the web rather than the local instance so new articles won't show up in the search results until they are published.
 
 ## Building and Testing
 
@@ -38,7 +37,19 @@ To build and test articles you simple save appropriately formatted files into th
 
 2. **R Markdown** &mdash; A source file that intermixes C++ and R code with markdown formatted text. For more details on using R Markdown see [[R-Markdown-Articles]].
 
+To add an article to the website you save either a Doxygen annotated C++ file or R Markdown file to the `src` directory. These source files need to include appropriate title, author, and summary fields (covered in the documents on the respective formats). They also need to have their file name prefaced with the date. For example:
 
+```
+2012-12-15-matrix-manipulation.cpp
+```
+
+Once you've added the file to the `src` directory you can compile it and convert it to HTML by executing `make`:
+
+```
+make
+```
+
+If you have previously executed `make preview` then after the build completes you can simply refresh the website to see how your article looks. 
 
 
 
