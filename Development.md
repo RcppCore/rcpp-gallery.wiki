@@ -33,9 +33,9 @@ This will run a local web server at [http://localhost:4000](http://localhost:400
 
 To build and test articles you simple save appropriately formatted files into the `src` directory and then run make. Rcpp Gallery articles are created using one of two formats:
 
-1. **Doxygen** &mdash; A C++ source file annotated with [Doxygen](http://www.stack.nl/~dimitri/doxygen/) comments that are converted into freestanding text when published to the web. For more details on using Doxygen see [[Doxygen-Articles]].
+1. **Doxygen** &mdash; A C++ source file annotated with [Doxygen](http://www.stack.nl/~dimitri/doxygen/) comments that are converted into freestanding text when published to the web (for more details on see [[Doxygen-Articles]]).
 
-2. **R Markdown** &mdash; A source file that intermixes C++ and R code with markdown formatted text. For more details on using R Markdown see [[R-Markdown-Articles]].
+2. **R Markdown** &mdash; A source file that intermixes C++ and R code with markdown formatted text (for more details see [[R-Markdown-Articles]]).
 
 To add an article to the website you save either a Doxygen annotated C++ file or R Markdown file to the `src` directory. These source files need to include appropriate title, author, and summary fields (covered in the documents on the respective formats). They also need to have their file name prefaced with the date. For example:
 
