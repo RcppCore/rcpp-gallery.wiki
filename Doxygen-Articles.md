@@ -46,5 +46,7 @@ modifyDataFrame(df)
 */
 ```
 
+Note that the continuation of the @summary field to a second line required that the second line be indented.
+
 Note also that R code is included in the article at the bottom. This code will be executed (and it's output printed) as part of rendering the article.
 
