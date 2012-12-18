@@ -15,7 +15,9 @@ Data frames can be manipulated using the `DataFrame` class. The indvidiual
 vectors composing a data frame can be accessed by name, modified, and then
 recombined into a new data frame.
 
-`` ` ``{r, engine='Rcpp'}
+<code>
+&#96;&#96;&#96;{r, engine='Rcpp'}
+</code>
 #include <Rcpp.h>
 using namespace Rcpp;
 
@@ -40,7 +42,9 @@ Note the use of the `_["a"]` syntax to create named arguments to the
 
 The function returns a modified copy of the data frame:
 
-`` ` ``{r}
+<code>
+&#96;&#96;&#96;{r}
+</code>
 df <- data.frame(a = c(1, 2, 3), b = c("x", "y", "z"))
 modifyDataFrame(df)
 &#96;&#96;&#96;
