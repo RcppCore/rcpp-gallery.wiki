@@ -1,9 +1,7 @@
-Contributions to the Rcpp Gallery are very welcome. Rcpp Gallery articles are very straightforward to create and consist of a single source file (either C++ or R Markdown).
-
-To encourage broad use in both open-source and commercial projects, all of the code in the Rcpp Gallery is published under the 
+Contributions to the Rcpp Gallery are very welcome. To encourage broad use in both open-source and commercial projects, all of the code in the Rcpp Gallery is published under the 
 [MIT License](https://github.com/jjallaire/rcpp-gallery/blob/gh-pages/LICENSE.txt). 
 
-There are two ways to contribute an article:
+Rcpp Gallery articles are very straightforward to create and consist of a single source file (either C++ or R Markdown). There are two ways to contribute an article:
 
 1. [Fork](https://help.github.com/articles/fork-a-repo) the Rcpp Gallery website and submit a [pull request](https://help.github.com/articles/using-pull-requests) with your new or updated articles; or
 
