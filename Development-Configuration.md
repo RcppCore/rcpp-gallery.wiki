@@ -30,7 +30,7 @@ make preview
 This will run a local web server at [http://localhost:4000](http://localhost:4000) that will serve a local preview of the website.
 
 
-## Building and Testing Examples
+## Building and Testing
 
 
 
