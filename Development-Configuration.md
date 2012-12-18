@@ -1,4 +1,4 @@
-This article covers the steps required to setup a local development configuration of the Rcpp Gallery website. Note that it's not required that you do this in order to contribute an example, however is recommended if you want see a preview of how the example will render within the website.
+This article covers the steps required to setup a local development configuration of the Rcpp Gallery website. Note that it's not required that you do this in order to contribute an article, however is recommended if you want see a preview of how the article will render within the website.
 
 ## Requirements
 
