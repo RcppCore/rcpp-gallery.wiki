@@ -6,7 +6,7 @@ Contributions to the Rcpp Gallery are very welcome. There are two ways to contri
 
 In either case, you can choose one of two formats for your article:
 
-1. **Doxygen** &mdash; A C++ source file annotated with [Doxygen](http://www.stack.nl/~dimitri/doxygen/) comments that are converted into freestanding text when published to the web. For more details on using Doxygen see [[Doxygen-Articles]].
+1. **Doxygen** &mdash; A C++ source file annotated with [Doxygen](http://www.stack.nl/~dimitri/doxygen/) comments that are converted into freestanding text when published to the web (for more details see [[Doxygen-Articles]]).
 
-2. **R Markdown** &mdash; A source file that intermixes C++ and R code with markdown formatted text. For more details on using R Markdown see [[R-Markdown-Articles]].
+2. **R Markdown** &mdash; A source file that intermixes C++ and R code with markdown formatted text (for more details see [[R-Markdown-Articles]]).
 
