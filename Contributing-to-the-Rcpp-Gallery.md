@@ -1,4 +1,6 @@
-Contributions to the Rcpp Gallery are very welcome. To encourage broad use in both open-source and commercial projects, all of the code in the Rcpp Gallery is published under the 
+Contributions to the Rcpp Gallery are very welcome. Rcpp Gallery articles are very straightforward to create and consist of a single source file (either C++ or R Markdown).
+
+To encourage broad use in both open-source and commercial projects, all of the code in the Rcpp Gallery is published under the 
 [MIT License](https://github.com/jjallaire/rcpp-gallery/blob/gh-pages/LICENSE.txt). 
 
 There are two ways to contribute an article:
@@ -7,7 +9,7 @@ There are two ways to contribute an article:
 
 2. Post your article on the web (e.g. using a [Gist](https://gist.github.com/)) and then [submit an issue](https://github.com/jjallaire/rcpp-gallery/issues/new) requesting that we include the article.
 
-In either case, you can choose one of two formats for your article:
+In either case, you can choose one of two authoring formats:
 
 1. **Doxygen** &mdash; A C++ source file annotated with [Doxygen](http://www.stack.nl/~dimitri/doxygen/) comments that are converted into freestanding text when published to the web (for more details see [[Doxygen-Articles]]).
 
