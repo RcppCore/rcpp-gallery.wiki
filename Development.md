@@ -24,7 +24,7 @@ sudo easy_install Pygments
 After you've cloned a copy of the Rcpp Gallery repository onto your local system, you can see a local preview of the website by switching to the repo directory and executing:
 
 ```
-make preview
+$ make preview
 ```
 
 This will run a local web server at [http://localhost:4000](http://localhost:4000) that will serve a local preview of the website. One important note about site preview: the global article search on the home page searches the Rcpp Gallery on the web rather than the local instance so new articles won't show up in the search results until they are published.
@@ -46,10 +46,11 @@ To add an article to the website you save either a Doxygen annotated C++ file or
 Once you've added the file to the `src` directory you can compile it and convert it to HTML by executing `make`:
 
 ```
-make
+$ make
 ```
 
 If you have previously executed `make preview` then after the build completes you can simply refresh the website to see how your article looks. 
+
 
 
 
