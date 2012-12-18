@@ -31,7 +31,7 @@ This will run a local web server at [http://localhost:4000](http://localhost:400
 
 ## Building and Testing
 
-To build and test articles you simple save appropriately formatted files into the `src` directory and then run `make`. Rcpp Gallery articles are created using one of two formats:
+To build and test articles you simple save appropriately formatted files into the `src` directory and then run make. Rcpp Gallery articles are created using one of two formats:
 
 1. **Doxygen** &mdash; A C++ source file annotated with [Doxygen](http://www.stack.nl/~dimitri/doxygen/) comments that are converted into freestanding text when published to the web. For more details on using Doxygen see [[Doxygen-Articles]].
 
@@ -43,7 +43,7 @@ To add an article to the website you save either a Doxygen annotated C++ file or
 2012-12-15-matrix-manipulation.cpp
 ```
 
-Once you've added the file to the `src` directory you can compile it and convert it to HTML by executing `make`:
+Once you've added the file to the `src` directory you can compile it and convert it to HTML by executing make:
 
 ```
 $ make
