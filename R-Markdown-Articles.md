@@ -2,7 +2,7 @@ R Markdown articles can include a mixture of C++ and R code as well as textual c
 
 Here's an example of an R Markdown article:
 
-<code>
+````````````````````````
 <!---
 title: Modifying a Data Frame
 author: JJ Allaire
@@ -44,4 +44,4 @@ The function returns a modified copy of the data frame:
 df <- data.frame(a = c(1, 2, 3), b = c("x", "y", "z"))
 modifyDataFrame(df)
 ```
-</code>
+````````````````````````
