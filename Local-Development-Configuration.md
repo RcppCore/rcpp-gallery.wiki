@@ -19,9 +19,9 @@ sudo gem install jekyll
 sudo easy_install Pygments
 ```
 
-## Local Preview
+## Website Preview
 
-After you've cloned a copy of the Rcpp Gallery repository onto your local system, you can see a local preview of the website by switching to the repo directory and executing:
+After you've cloned a copy of the Rcpp Gallery repository onto your system, you can see a local preview of the website by switching to the repo directory and executing:
 
 ```
 $ make preview
