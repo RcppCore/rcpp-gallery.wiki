@@ -52,5 +52,4 @@ $ make
 
 If you have previously executed `make preview` then after the build completes you can simply refresh the website to see how your article looks. 
 
-For additional information on how to author C++ or R Markdown source files for inclusion in the Rcpp Gallery please see the [[]]
-
+For additional information on how to author C++ or R Markdown source files for inclusion in the Rcpp Gallery please see [[Contributing-to-the-Rcpp-Gallery]].
