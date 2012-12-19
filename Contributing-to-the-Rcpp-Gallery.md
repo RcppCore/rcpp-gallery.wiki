@@ -56,16 +56,10 @@ Here is an example of a source file authored using this format: [2012-12-18-simu
 
 ## Submitting an Article
 
-Rcpp Gallery articles are very straightforward to create and consist of a single source file (either C++ or R Markdown). There are two ways to contribute an article:
+You can submit an article for inclusion in the Rcpp Gallery in one of two ways:
 
-1. [Fork](https://help.github.com/articles/fork-a-repo) the Rcpp Gallery website and submit a [pull request](https://help.github.com/articles/using-pull-requests) with your new or updated articles; or
+1. Post your article on the web (e.g. using a [Gist](https://gist.github.com/)) and then [submit an issue](https://github.com/jjallaire/rcpp-gallery/issues/new) requesting that we include the article.
 
-2. Post your article on the web (e.g. using a [Gist](https://gist.github.com/)) and then [submit an issue](https://github.com/jjallaire/rcpp-gallery/issues/new) requesting that we include the article.
+2. [Fork](https://help.github.com/articles/fork-a-repo) the Rcpp Gallery website and submit a [pull request](https://help.github.com/articles/using-pull-requests) with your new or updated articles.
 
-In either case, you can choose one of two authoring formats:
-
-1. **Doxygen** &mdash; A C++ source file annotated with [Doxygen](http://www.stack.nl/~dimitri/doxygen/) comments that are converted into freestanding text when published to the web (for more details see [[Doxygen-Articles]]).
-
-2. **R Markdown** &mdash; A source file that intermixes C++ and R code with markdown formatted text (for more details see [[R-Markdown-Articles]]).
-
-If you are submitting a pull request or want to preview what your article will look like once it's published, you'll likely want to clone the Rcpp Gallery repository and setup a local development configuration. Details on doing this are covered in the [[Development-Setup]] article.
+If you are submitting a pull request and;or want to preview what your article will look like once it's published, you'll likely want to clone the Rcpp Gallery repository and setup a local development configuration. Details on doing this are covered in the [[Development-Setup]] article.
