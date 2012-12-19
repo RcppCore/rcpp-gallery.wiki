@@ -27,23 +27,24 @@ After you've cloned a copy of the Rcpp Gallery repository onto your local system
 $ make preview
 ```
 
-This will run a local web server at [http://localhost:4000](http://localhost:4000) that will serve a local preview of the website. One important note about site preview: the global article search on the home page searches the Rcpp Gallery on the web rather than the local instance so new articles won't show up in the search results until they are published.
+This will run a local web server at [http://localhost:4000](http://localhost:4000) that will serve a preview of the website. One important note about site preview: the global article search on the home page searches the Rcpp Gallery on the web rather than the local instance so new articles won't show up in the search results until they are published.
 
 ## Building and Testing
 
-To build and test articles you simple save appropriately formatted files into the `src` directory and then run make. Rcpp Gallery articles are created using one of two formats:
+The Rcpp Gallery website is built off of the source files within the `src` directory of the repository. To add an article to the website you need to:
 
-1. **Doxygen** &mdash; A C++ source file annotated with [Doxygen](http://www.stack.nl/~dimitri/doxygen/) comments that are converted into freestanding text when published to the web (for more details on see [[Doxygen-Articles]]).
+* Add an appropriately formatted source file to this directory; and
+* Execute `make` to compile the source file into web content
 
-2. **R Markdown** &mdash; A source file that intermixes C++ and R code with markdown formatted text (for more details see [[R-Markdown-Articles]]).
+Source files can either by plain C++ files (with some special [Doxygen](http://www.stack.nl/~dimitri/doxygen/) comments) or an [R Markdown](http://www.rstudio.com/ide/docs/r_markdown) file that includes C++ code blocks. In both cases source files need to be named with their date as a prefix to the filename (e.g. to publish an article with a date of December 15th, 2012 you'd preface the filename with 2012-12-15).
 
-To add an article to the website you save either a Doxygen annotated C++ file or R Markdown file to the `src` directory. These source files need to include appropriate title, author, and summary fields (covered in the documents on the respective formats). They also need to have their file name prefaced with the date. For example:
+For example, to add a C++ source file that includes an article on Matrix multiplication you might add the following file to the repository:
 
 ```
-2012-12-15-matrix-manipulation.cpp
+src/2012-12-15-matrix-manipulation.cpp
 ```
 
-Once you've added the file to the `src` directory you can compile it and convert it to HTML by executing make:
+You can then compile the file and add it to the website by executing make within either the root or src directory:
 
 ```
 $ make
@@ -51,6 +52,5 @@ $ make
 
 If you have previously executed `make preview` then after the build completes you can simply refresh the website to see how your article looks. 
 
-
-
+For additional information on how to author C++ or R Markdown source files for inclusion in the Rcpp Gallery please see the [[]]
 
