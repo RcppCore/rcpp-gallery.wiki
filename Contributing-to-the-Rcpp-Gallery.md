@@ -5,7 +5,9 @@ To contribute an article to the Rcpp Gallery you create a source file containing
 
 ## C++ with Doxygen
 
-To create an article using a C++ source file you add an opening comment to the source file containing a pre-defined set of Doxygen fields. For example:
+You can author articles by simply creating a C++ source file with Doxygen comments. These source files are processed using `Rcpp::sourceCpp` so can easily export their functions to R and then include R code chunks to demonstrate their use. 
+
+To start with, you add an opening comment to the source file containing a pre-defined set of Doxygen fields. For example:
 
     /**
      * @title Modifying a Data Frame
@@ -19,7 +21,13 @@ To create an article using a C++ source file you add an opening comment to the s
 
 Note that the `@license MIT` field is required for all submissions and that the `@summary` field requires indenting if you want to continue it on additional lines.
 
-C++ source files will be processed using the `Rcpp::sourceCpp` function so can also include embedded R code chunks. For example:
+The remainder of the file contains a mix of the following:
+
+* Freestanding C++ code that will be compiled using `sourceCpp`
+* Additional Doxygen-style comment blocks (e.g. starting with `/**`) that will be converted to HTML in published articles. 
+* R code chunks that will be sourced and run by `sourceCpp`
+
+Here's an example of including an embedded R code chunk:
 
     /*** R
     df <- data.frame(a = c(1, 2, 3),
@@ -27,10 +35,9 @@ C++ source files will be processed using the `Rcpp::sourceCpp` function so can a
     modifyDataFrame(df)
     */
 
-Here are two examples of articles authored using this format:
+Here's an example of C++ source file created using these conventions: [2012-14-14-modifying-a-data-frame.cpp](https://github.com/jjallaire/rcpp-gallery/blob/gh-pages/src/2012-12-14-modifying-a-data-frame.cpp).
 
-* [2012-14-14-modifying-a-data-frame.cpp](https://github.com/jjallaire/rcpp-gallery/blob/gh-pages/src/2012-12-14-modifying-a-data-frame.cpp)
-* [2012-12-14-transforming-a-matrix.cpp](https://github.com/jjallaire/rcpp-gallery/blob/gh-pages/src/2012-12-14-transforming-a-matrix.cpp)
+Invoking `make` compiles this source file and converts it into this article on the website: [http://gallery.rcpp.org/articles/modifying-a-data-frame/](http://gallery.rcpp.org/articles/modifying-a-data-frame/)
 
 ## R Markdown
 
