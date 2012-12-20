@@ -7,9 +7,7 @@ The Rcpp Gallery website is built using the [Jekyll](https://github.com/mojombo/
 #### Ubuntu 
 
 ```
-sudo apt-get install rubygems 
-sudo gem install jekyll
-sudo apt-get install python-pygments
+sudo apt-get install jekyll python-pygments
 ```
 
 #### Mac OS X
