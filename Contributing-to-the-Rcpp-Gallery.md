@@ -12,14 +12,14 @@ To start with, you add an opening comment to the source file containing a pre-de
     /**
      * @title Modifying a Data Frame
      * @author Dirk Eddelbuettel
-     * @license MIT
+     * @license GPL (>= 2)
      * @tags dataframe
      * @summary Demonstrates modifying a data frame passed to a function and 
      *   returning the modified version.
      */
 
 
-Note that the `@license MIT` field is required for all submissions and that the `@summary` field requires indenting if you want to continue it on additional lines.
+Note that the `@license GPL (>= 2)` field is required for all submissions and that the `@summary` field requires indenting if you want to continue it on additional lines.
 
 The remainder of the file contains a mix of the following:
 
@@ -46,13 +46,13 @@ R Markdown articles can include a mixture of C++ and R code as well as textual c
     ---
     title: Modifying a Data Frame
     author: Dirk Eddelbuettel
-    license: MIT
+    license: GPL (>= 2)
     tags: dataframe
     summary: Demonstrates modifying a data frame passed to a function and 
        returning the modified version
     ---
 	
-Note that the `license: MIT` field is required for all submissions and that the `summary` field requires indenting if you want to continue it on additional lines.
+Note that the `license: GPL (>= 2)` field is required for all submissions and that the `summary` field requires indenting if you want to continue it on additional lines.
 
 Within R Markdown documents you can specify that the code inside a chunk is C++ code by specifying
 the engine='Rcpp' option, for example:
