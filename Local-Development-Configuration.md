@@ -4,7 +4,7 @@ This article covers the steps required to setup a local development configuratio
 
 The Rcpp Gallery website is built using the [Jekyll](https://github.com/mojombo/jekyll/wiki) static website generator and uses [Pygments](http://pygments.org/) for syntax highlighting of code. The first thing you'll want to do is ensure that both of these utilities are installed on your system:
 
-#### Ubuntu 
+#### Debian/Ubuntu 
 
 ```
 sudo apt-get install jekyll python-pygments
