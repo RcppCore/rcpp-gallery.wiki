@@ -61,6 +61,8 @@ the engine='Rcpp' option, for example:
  
 Here is an example of a source file authored using this format: [2012-12-18-simulating-vector-autoregressive-process.Rmd](https://github.com/jjallaire/rcpp-gallery/blob/gh-pages/src/2012-12-18-simulating-vector-autoregressive-process.Rmd)
 
+Invoking `make` compiles the Rmd file and converts it into this article on the website: [http://gallery.rcpp.org/articles/simulating-vector-autoregressive-process/](http://gallery.rcpp.org/articles/simulating-vector-autoregressive-process/)
+
 ## Submitting an Article
 
 You can submit an article for inclusion in the Rcpp Gallery in one of two ways:
