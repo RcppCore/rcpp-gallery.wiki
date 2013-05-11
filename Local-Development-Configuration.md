@@ -17,6 +17,28 @@ sudo gem install jekyll
 sudo easy_install Pygments
 ```
 
+#### C++ Libraries and Tools
+
+The Boost libraries are required to build some samples. On Debian/Ubuntu they can be installed using:
+
+```
+sudo apt-get install libboost-dev
+```
+
+In addition, some articles make use of C++11 features, so a newer version of GCC (4.7+) or Clang (3.2+) should be used to build the gallery.
+
+#### R Packages
+
+The following R packages are required to build the Rcpp Gallery:
+
+- Rcpp
+- RcppEigen
+- RcppArmadillo
+- xts
+- BH
+- bigmemory
+- knitr
+
 ## Website Preview
 
 After you've cloned a copy of the Rcpp Gallery repository onto your system, you can see a local preview of the website by switching to the repo directory and executing:
