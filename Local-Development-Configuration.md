@@ -39,6 +39,8 @@ The following R packages are required to build the Rcpp Gallery:
 - BH
 - bigmemory
 - knitr
+- benchmark
+- rbenchmark
 
 ## Website Preview
 
