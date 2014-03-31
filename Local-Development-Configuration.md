@@ -35,6 +35,7 @@ The following R packages are required to build the Rcpp Gallery:
 - RcppEigen
 - RcppArmadillo
 - RcppProgress
+- RcppGSL
 - xts
 - BH
 - bigmemory
