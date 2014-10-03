@@ -37,28 +37,98 @@ Here's an example of C++ source file created using these conventions: [2012-14-1
 Invoking `make` compiles this source file and converts it into this article on the website: [http://gallery.rcpp.org/articles/modifying-a-data-frame/](http://gallery.rcpp.org/articles/modifying-a-data-frame/)
 
 ## R Markdown
-
+ 
 R Markdown articles can include a mixture of C++ and R code as well as textual content formatted using markdown. R Markdown articles need to include title, author, tags, and summary fields in a `---` delimited block at the top of the file:
-
+ 
     ---
     title: Modifying a Data Frame
     author: Dirk Eddelbuettel
     license: GPL (>= 2)
     tags: dataframe
-    summary: Demonstrates modifying a data frame passed to a function and 
+    summary: Demonstrates modifying a data frame passed to a function and
        returning the modified version
     ---
-	
+ 
 Note that the `license: GPL (>= 2)` field is required for all submissions and that the `summary` field requires indenting if you want to continue it on additional lines.
-
+ 
 Within R Markdown documents you can specify that the code inside a chunk is C++ code by specifying
 the engine='Rcpp' option, for example:
-
+ 
     ```{r, engine='Rcpp'}
  
 Here is an example of a source file authored using this format: [2012-12-18-simulating-vector-autoregressive-process.Rmd](https://github.com/jjallaire/rcpp-gallery/blob/gh-pages/src/2012-12-18-simulating-vector-autoregressive-process.Rmd)
-
+ 
 Invoking `make` compiles the Rmd file and converts it into this article on the website: [http://gallery.rcpp.org/articles/simulating-vector-autoregressive-process/](http://gallery.rcpp.org/articles/simulating-vector-autoregressive-process/)
+ 
+### Formatting
+ 
+#### Features
+ 
+Mathematical expressions can be included in R Markdown files and will now be
+rendered by MathJax. To use this functionality, the `mathjax: true` field is
+required, as below.
+ 
+    ---
+    title: Modifying a Data Frame
+    author: Dirk Eddelbuettel
+    license: GPL (>= 2)
+    tags: dataframe
+    mathjax: true
+    summary: Demonstrates modifying a data frame passed to a function and
+    returning the modified version
+ 
+    ---
+ 
+Next, you need to format your mathematical expressions in a way that is
+expected. For **inline** math using LaTeX markup like
+ 
+    The equation $$ \hat{\beta} = {X'X}^{-1}X'y $$ makes a good tattoo.
+ 
+or
+ 
+ 
+    The equation
+    $$ \hat{\beta} = {X'X}^{-1}X'y $$
+    makes a good tattoo.
+ 
+For **display** math, you would use
+ 
+    The equation
+ 
+    $$ \hat{\beta} = {X'X}^{-1}X'y $$
+ 
+    makes a good tattoo.
+ 
+There are [some issues](https://github.com/gettalong/kramdown/issues/46) with
+tables and the `|` character, though. These can be avoided by using `\vert` and
+not `|`.
+ 
+#### Conventions
+ 
+Contributors will usually use headings of different levels in their
+posts and in markdown this might look like the following:
+ 
+    # my top level heading
+    some text
+ 
+    ## a subsection
+    more text
+ 
+    # another top level heading
+    still yet, more text
+ 
+However, so the generated HTML file is styled correctly, the convention is to
+have top level headings at `##`, not `#`. The correct version of the above
+snippet is as follows:
+ 
+    ## my top level heading
+    some text
+ 
+    ### a subsection
+    more text
+ 
+    ## another top level heading
+    still yet, more text
 
 ## Submitting an Article
 
