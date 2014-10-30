@@ -2,12 +2,21 @@ This article covers the steps required to setup a local development configuratio
 
 ## Requirements
 
-The Rcpp Gallery website is built using the [Jekyll](https://github.com/mojombo/jekyll/wiki) static website generator and uses [Pygments](http://pygments.org/) for syntax highlighting of code. The first thing you'll want to do is ensure that both of these utilities are installed on your system:
+The Rcpp Gallery website is built using the [Jekyll](https://github.com/mojombo/jekyll/wiki) static website generator and uses [Pygments](http://pygments.org/) for syntax highlighting of code.  If your version of jekyll is not new enough (i.e., not at least version 2.0.0 or higher), certain features 
+of the Rcpp Gallery website (like figures) will not work for you. Jekyll version 2.4.0 is the
+recommended version. The first thing you'll want to do is ensure that both of these utilities are installed on your system:
 
 #### Debian/Ubuntu 
 
 ```
 sudo apt-get install jekyll python-pygments
+```
+
+If the repository for your Debian--based system only has older Jekyll versions, use
+
+```
+sudo apt-get install ruby-dev
+sudo gem install jekyll
 ```
 
 #### Mac OS X
@@ -22,7 +31,7 @@ sudo easy_install Pygments
 The Boost libraries are required to build some samples. On Debian/Ubuntu they can be installed using:
 
 ```
-sudo apt-get install libboost-dev
+sudo apt-get install libboost-all-dev
 ```
 
 In addition, some articles make use of C++11 features, so a newer version of GCC (4.7+) or Clang (3.2+) should be used to build the gallery.
