@@ -28,10 +28,10 @@ sudo easy_install Pygments
 
 #### C++ Libraries and Tools
 
-The Boost libraries are required to build some samples. On Debian/Ubuntu they can be installed using:
+The GSL and Boost libraries are required to build some samples. On Debian/Ubuntu they can be installed using:
 
 ```
-sudo apt-get install libboost-all-dev
+sudo apt-get install libgsl0-dev libboost-all-dev
 ```
 
 In addition, some articles make use of C++11 features, so a newer version of GCC (4.7+) or Clang (3.2+) should be used to build the gallery.
