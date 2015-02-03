@@ -16,6 +16,7 @@ If the repository for your Debian--based system only has older Jekyll versions, 
 
 ```
 sudo apt-get install ruby-dev
+sudo gem install therubyracer
 sudo gem install jekyll
 ```
 
