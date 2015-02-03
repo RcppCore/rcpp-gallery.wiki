@@ -51,7 +51,9 @@ The following R packages are required to build the Rcpp Gallery:
 - xts
 - BH
 - bigmemory
+- bayesm
 - numbers
+- Zelig
 - knitr
 - benchmark
 - rbenchmark
