@@ -47,6 +47,7 @@ The following R packages are required to build the Rcpp Gallery:
 - RcppProgress
 - RcppGSL
 - RcppParallel
+- TTR
 - xts
 - BH
 - bigmemory
