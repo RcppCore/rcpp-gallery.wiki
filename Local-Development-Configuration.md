@@ -32,7 +32,7 @@ sudo easy_install Pygments
 Several system-level libraries are required to build all of the articles. On Debian/Ubuntu they can be installed using:
 
 ```
-sudo apt-get install libgsl0-dev libboost-all-dev python2.7 python2.7-dev
+sudo apt-get install libgsl0-dev libboost-all-dev python2.7 python2.7-dev libgmp3-dev
 ```
 
 In addition, some articles make use of C++11 features, so a newer version of GCC (4.7+) or Clang (3.2+) should be used to build the gallery.
@@ -51,6 +51,7 @@ The following R packages are required to build the Rcpp Gallery:
 - xts
 - BH
 - bigmemory
+- numbers
 - knitr
 - benchmark
 - rbenchmark
