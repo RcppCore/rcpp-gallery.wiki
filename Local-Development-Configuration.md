@@ -51,6 +51,7 @@ The following R packages are required to build the Rcpp Gallery:
 - xts
 - BH
 - bigmemory
+- fields
 - bayesm
 - mvtnorm
 - numbers
