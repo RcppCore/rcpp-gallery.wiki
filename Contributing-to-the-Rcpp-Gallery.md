@@ -20,7 +20,9 @@ Note that the `@license GPL (>= 2)` field is required for all submissions and th
 
 The remainder of the file contains a mix of the following:
 
-* Freestanding C++ code that will be compiled using `sourceCpp`
+* Freestanding C++ code that will be compiled using `sourceCpp` and which follows Rcpp Gallery conventions: 
+    1. Rcpp namespace should be globally available ("using namespace Rcpp;"); and
+    2. Other namespaces (e.g. R, std, arma, etc.) should be explicitly qualified.
 * Additional Doxygen-style comment blocks (e.g. starting with `/**`) that will be converted to HTML in published articles. 
 * R code chunks that will be sourced and run by `sourceCpp`
 
