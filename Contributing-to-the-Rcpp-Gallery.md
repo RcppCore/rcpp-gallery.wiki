@@ -34,7 +34,7 @@ Here's an example of including an embedded R code chunk:
     modifyDataFrame(df)
     */
 
-Here's an example of C++ source file created using these conventions: [2012-14-14-modifying-a-data-frame.cpp](https://github.com/jjallaire/rcpp-gallery/blob/gh-pages/src/2012-12-14-modifying-a-data-frame.cpp).
+Here's an example of C++ source file created using these conventions: [2012-14-14-modifying-a-data-frame.cpp](https://github.com/RcppCore/rcpp-gallery/blob/gh-pages/src/2012-12-14-modifying-a-data-frame.cpp).
 
 Invoking `make` compiles this source file and converts it into this article on the website: [http://gallery.rcpp.org/articles/modifying-a-data-frame/](http://gallery.rcpp.org/articles/modifying-a-data-frame/)
 
@@ -58,7 +58,7 @@ the engine='Rcpp' option, for example:
  
     ```{r, engine='Rcpp'}
  
-Here is an example of a source file authored using this format: [2012-12-18-simulating-vector-autoregressive-process.Rmd](https://github.com/jjallaire/rcpp-gallery/blob/gh-pages/src/2012-12-18-simulating-vector-autoregressive-process.Rmd)
+Here is an example of a source file authored using this format: [2012-12-18-simulating-vector-autoregressive-process.Rmd](https://github.com/RcppCore/rcpp-gallery/blob/gh-pages/src/2012-12-18-simulating-vector-autoregressive-process.Rmd)
  
 Invoking `make` compiles the Rmd file and converts it into this article on the website: [http://gallery.rcpp.org/articles/simulating-vector-autoregressive-process/](http://gallery.rcpp.org/articles/simulating-vector-autoregressive-process/)
  
@@ -138,6 +138,6 @@ You can submit an article for inclusion in the Rcpp Gallery in one of two ways:
 
 1. [Fork](https://help.github.com/articles/fork-a-repo) the Rcpp Gallery website and submit a [pull request](https://help.github.com/articles/using-pull-requests) with your new or updated articles.
 
-2. Post your article on the web (e.g. using a [Gist](https://gist.github.com/)) and then [submit an issue](https://github.com/jjallaire/rcpp-gallery/issues/new) requesting that we include the article.
+2. Post your article on the web (e.g. using a [Gist](https://gist.github.com/)) and then [submit an issue](https://github.com/RcppCore/rcpp-gallery/issues/new) requesting that we include the article.
 
 If you are submitting a pull request and/or want to preview what your article will look like once it's published, you'll likely want to clone the Rcpp Gallery repository and setup a local development configuration. Details on doing this are covered in the [[Local-Development-Configuration]] article.
