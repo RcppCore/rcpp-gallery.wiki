@@ -136,7 +136,7 @@ snippet is as follows:
 
 You can submit an article for inclusion in the Rcpp Gallery in one of two ways:
 
-1. [Fork](https://help.github.com/articles/fork-a-repo) the Rcpp Gallery website and submit a [pull request](https://help.github.com/articles/using-pull-requests) with your new or updated articles. But before doing a pull request, it is often advisable to _first_ discuss the proposed change, here a new article, and establish consensus. See [this recommendation in the Rcpp repo]() which also mentions it for its context.
+1. [Fork](https://help.github.com/articles/fork-a-repo) the Rcpp Gallery website and submit a [pull request](https://help.github.com/articles/using-pull-requests) with your new or updated articles. But before doing a pull request, it is often advisable to _first_ discuss the proposed change, here a new article, and establish consensus. See [this recommendation in the Rcpp repo](https://github.com/RcppCore/Rcpp/blob/master/Contributing.md) which also mentions it for its context.
 
 2. Post your article on the web (e.g. using a [Gist](https://gist.github.com/)) and then [submit an issue](https://github.com/RcppCore/rcpp-gallery/issues/new) requesting that we include the article.
 
